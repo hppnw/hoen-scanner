@@ -1,0 +1,37 @@
+[
+  {
+    "city": "petalborough",
+    "title": "The Grand Petalborough Hotel",
+    "kind": "hotel"
+  },
+  {
+    "city": "petalborough",
+    "title": "Petalborough Inn & Suites",
+    "kind": "hotel"
+  },
+  {
+    "city": "petalborough",
+    "title": "Petalborough Boutique Stay",
+    "kind": "hotel"
+  },
+  {
+    "city": "rustburg",
+    "title": "Rustburg Central Hotel",
+    "kind": "hotel"
+  },
+  {
+    "city": "rustburg",
+    "title": "Rustburg Riverside Lodge",
+    "kind": "hotel"
+  },
+  {
+    "city": "shaleport",
+    "title": "Shaleport Harbour Hotel",
+    "kind": "hotel"
+  },
+  {
+    "city": "shaleport",
+    "title": "The Shaleport Arms",
+    "kind": "hotel"
+  }
+]

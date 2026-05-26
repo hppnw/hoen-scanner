@@ -1,0 +1,37 @@
+[
+  {
+    "city": "petalborough",
+    "title": "Petalborough Prestige Cars",
+    "kind": "rental_car"
+  },
+  {
+    "city": "petalborough",
+    "title": "Petalborough Budget Rentals",
+    "kind": "rental_car"
+  },
+  {
+    "city": "petalborough",
+    "title": "Petalborough City Drive",
+    "kind": "rental_car"
+  },
+  {
+    "city": "rustburg",
+    "title": "Rustburg Auto Hire",
+    "kind": "rental_car"
+  },
+  {
+    "city": "rustburg",
+    "title": "Rustburg Economy Cars",
+    "kind": "rental_car"
+  },
+  {
+    "city": "shaleport",
+    "title": "Shaleport Car Rentals",
+    "kind": "rental_car"
+  },
+  {
+    "city": "shaleport",
+    "title": "Shaleport Luxury Wheels",
+    "kind": "rental_car"
+  }
+]
